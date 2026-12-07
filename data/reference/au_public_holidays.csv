@@ -1,0 +1,76 @@
+holiday_date,holiday_name,is_national,states
+2023-01-02,New Year's Day,True,
+2023-01-26,Australia Day,True,
+2023-03-06,Labour Day,False,WA
+2023-03-13,Canberra Day,False,ACT
+2023-03-13,Adelaide Cup Day,False,SA
+2023-03-13,Eight Hours Day,False,TAS
+2023-03-13,Labour Day,False,VIC
+2023-04-07,Good Friday,True,
+2023-04-08,Holy Saturday,False,ACT;NSW;NT;QLD;SA;VIC
+2023-04-09,Easter Sunday,False,ACT;NSW;NT;QLD;VIC;WA
+2023-04-10,Easter Monday,True,
+2023-04-25,Anzac Day,True,
+2023-05-01,May Day,False,NT
+2023-05-01,Labour Day,False,QLD
+2023-05-29,Reconciliation Day,False,ACT
+2023-06-05,Western Australia Day,False,WA
+2023-06-12,King's Birthday,False,ACT;NSW;NT;SA;TAS;VIC
+2023-08-07,Picnic Day,False,NT
+2023-09-25,King's Birthday,False,WA
+2023-09-29,Friday before AFL Grand Final,False,VIC
+2023-10-02,Labour Day,False,ACT;NSW;SA
+2023-10-02,King's Birthday,False,QLD
+2023-11-07,Melbourne Cup,False,VIC
+2023-12-25,Christmas Day,True,
+2023-12-26,St. Stephen's Day,True,
+2024-01-01,New Year's Day,True,
+2024-01-26,Australia Day,True,
+2024-03-04,Labour Day,False,WA
+2024-03-11,Labour Day,False,VIC
+2024-03-11,Eight Hours Day,False,TAS
+2024-03-11,Canberra Day,False,ACT
+2024-03-11,Adelaide Cup Day,False,SA
+2024-03-29,Good Friday,True,
+2024-03-30,Holy Saturday,False,ACT;NSW;NT;QLD;SA;VIC
+2024-03-31,Easter Sunday,False,ACT;NSW;NT;QLD;SA;VIC;WA
+2024-04-01,Easter Monday,True,
+2024-04-25,Anzac Day,True,
+2024-05-06,Labour Day,False,QLD
+2024-05-06,May Day,False,NT
+2024-05-27,Reconciliation Day,False,ACT
+2024-06-03,Western Australia Day,False,WA
+2024-06-10,King's Birthday,False,ACT;NSW;NT;SA;TAS;VIC
+2024-08-05,Picnic Day,False,NT
+2024-09-27,Friday before AFL Grand Final,False,VIC
+2024-09-30,King's Birthday,False,WA
+2024-10-07,Labour Day,False,ACT;NSW;SA
+2024-10-07,King's Birthday,False,QLD
+2024-11-05,Melbourne Cup,False,VIC
+2024-12-25,Christmas Day,True,
+2024-12-26,St. Stephen's Day,True,
+2025-01-01,New Year's Day,True,
+2025-01-27,Australia Day,True,
+2025-03-03,Labour Day,False,WA
+2025-03-10,Eight Hours Day,False,TAS
+2025-03-10,Labour Day,False,VIC
+2025-03-10,Canberra Day,False,ACT
+2025-03-10,Adelaide Cup Day,False,SA
+2025-04-18,Good Friday,True,
+2025-04-19,Holy Saturday,False,ACT;NSW;NT;QLD;SA;VIC
+2025-04-20,Easter Sunday,False,ACT;NSW;NT;QLD;SA;VIC;WA
+2025-04-21,Easter Monday,True,
+2025-04-25,Anzac Day,True,
+2025-05-05,May Day,False,NT
+2025-05-05,Labour Day,False,QLD
+2025-06-02,Western Australia Day,False,WA
+2025-06-02,Reconciliation Day,False,ACT
+2025-06-09,King's Birthday,False,ACT;NSW;NT;SA;TAS;VIC
+2025-08-04,Picnic Day,False,NT
+2025-09-26,Friday before AFL Grand Final,False,VIC
+2025-09-29,King's Birthday,False,WA
+2025-10-06,Labour Day,False,ACT;NSW;SA
+2025-10-06,King's Birthday,False,QLD
+2025-11-04,Melbourne Cup,False,VIC
+2025-12-25,Christmas Day,True,
+2025-12-26,St. Stephen's Day,True,
